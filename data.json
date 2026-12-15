@@ -968,7 +968,7 @@
         "CHIN": 18,
         "CONDITIONING": 6,
         "TYPE": 2,
-        "RATING": 26,
+        "RATING": 25,
         "STATUS": 26,
         "IPS": 341,
         "HEIGHT": 1,
@@ -984,60 +984,17 @@
         ],
         "RECORD": [
             32,
-            16,
+            17,
             0
         ],
-        "RANK": 33,
+        "RANK": 39,
         "TRAINING": [
-            3,
+            1,
             null,
             false
         ],
         "FIGHTPLAN": "417clinchR1",
-        "OPPONENT": [
-            4,
-            1699466,
-            "Akron Grindhause",
-            5,
-            [
-                [
-                    2,
-                    4,
-                    0.0,
-                    0.5,
-                    0.0,
-                    0.17,
-                    0.0
-                ],
-                [
-                    2,
-                    4,
-                    0.0,
-                    0.67,
-                    0.17,
-                    0.0,
-                    0.0
-                ],
-                [
-                    2,
-                    4,
-                    0.0,
-                    0.2,
-                    0.6,
-                    0.2,
-                    0.0
-                ],
-                [
-                    2,
-                    6,
-                    0.02,
-                    0.22,
-                    0.49,
-                    0.09,
-                    0.02
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1696894": {
         "NAME": "Kel`metzger",
@@ -1744,7 +1701,7 @@
             6,
             0
         ],
-        "RANK": 35,
+        "RANK": 54,
         "TRAINING": [
             4,
             2,
@@ -1762,9 +1719,9 @@
         "CHIN": 17,
         "CONDITIONING": 9,
         "TYPE": 3,
-        "RATING": 28,
+        "RATING": 27,
         "STATUS": 28,
-        "IPS": 84,
+        "IPS": 97,
         "HEIGHT": 2,
         "BUILD": 0,
         "WEIGHT": [
@@ -1778,60 +1735,17 @@
         ],
         "RECORD": [
             22,
-            4,
+            5,
             0
         ],
-        "RANK": 1,
+        "RANK": 12,
         "TRAINING": [
             1,
             3,
             false
         ],
         "FIGHTPLAN": "6H122alloutR1",
-        "OPPONENT": [
-            2,
-            1696870,
-            "Stockton Grindhause",
-            7,
-            [
-                [
-                    1,
-                    2,
-                    0.0,
-                    0.5,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    2,
-                    0.0,
-                    0.5,
-                    0.12,
-                    0.0,
-                    0.12
-                ],
-                [
-                    1,
-                    3,
-                    0.0,
-                    0.57,
-                    0.0,
-                    0.14,
-                    0.0
-                ],
-                [
-                    1,
-                    3,
-                    0.24,
-                    0.35,
-                    0.2,
-                    0.02,
-                    0.1
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1700226": {
         "NAME": "Kul`idris",
@@ -2242,7 +2156,7 @@
         "CHIN": 17,
         "CONDITIONING": 7,
         "TYPE": 0,
-        "RATING": 19,
+        "RATING": 20,
         "STATUS": 21,
         "IPS": 52,
         "HEIGHT": 1,
@@ -2257,61 +2171,18 @@
             4
         ],
         "RECORD": [
-            17,
+            18,
             6,
             0
         ],
-        "RANK": 74,
+        "RANK": 71,
         "TRAINING": [
             1,
             null,
             false
         ],
         "FIGHTPLAN": "6H122alloutR1",
-        "OPPONENT": [
-            7,
-            62487,
-            "Magnus Johansson",
-            0,
-            [
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    2,
-                    0.0,
-                    0.0,
-                    0.04,
-                    0.92,
-                    0.04
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1700656": {
         "NAME": "Kel`andy",
@@ -2562,9 +2433,9 @@
         "CHIN": 17,
         "CONDITIONING": 9,
         "TYPE": 2,
-        "RATING": 26,
+        "RATING": 25,
         "STATUS": 26,
-        "IPS": 52,
+        "IPS": 59,
         "HEIGHT": 1,
         "BUILD": 0,
         "WEIGHT": [
@@ -2578,60 +2449,17 @@
         ],
         "RECORD": [
             18,
-            5,
+            6,
             0
         ],
-        "RANK": 15,
+        "RANK": 26,
         "TRAINING": [
-            4,
-            2,
+            1,
+            null,
             false
         ],
         "FIGHTPLAN": "5H105insideR2",
-        "OPPONENT": [
-            4,
-            844696,
-            "Big Ott",
-            5,
-            [
-                [
-                    1,
-                    4,
-                    0.0,
-                    0.0,
-                    0.5,
-                    0.0,
-                    0.5
-                ],
-                [
-                    4,
-                    5,
-                    0.33,
-                    0.17,
-                    0.0,
-                    0.0,
-                    0.33
-                ],
-                [
-                    1,
-                    4,
-                    0.25,
-                    0.25,
-                    0.0,
-                    0.0,
-                    0.5
-                ],
-                [
-                    0,
-                    7,
-                    0.16,
-                    0.0,
-                    0.19,
-                    0.29,
-                    0.19
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1700704": {
         "NAME": "Fel`keith",
@@ -2722,9 +2550,9 @@
         "CHIN": 17,
         "CONDITIONING": 7,
         "TYPE": 2,
-        "RATING": 24,
+        "RATING": 23,
         "STATUS": 25,
-        "IPS": 41,
+        "IPS": 59,
         "HEIGHT": 2,
         "BUILD": 0,
         "WEIGHT": [
@@ -2738,60 +2566,17 @@
         ],
         "RECORD": [
             17,
-            6,
+            7,
             0
         ],
-        "RANK": 48,
+        "RANK": 51,
         "TRAINING": [
             1,
             null,
             false
         ],
         "FIGHTPLAN": "5H114insideR1",
-        "OPPONENT": [
-            4,
-            1278560,
-            "Make Love",
-            3,
-            [
-                [
-                    2,
-                    3,
-                    0.0,
-                    0.25,
-                    0.0,
-                    0.75,
-                    0.0
-                ],
-                [
-                    0,
-                    4,
-                    0.0,
-                    0.25,
-                    0.25,
-                    0.5,
-                    0.0
-                ],
-                [
-                    0,
-                    4,
-                    0.0,
-                    0.25,
-                    0.0,
-                    0.75,
-                    0.0
-                ],
-                [
-                    0,
-                    3,
-                    0.17,
-                    0.06,
-                    0.06,
-                    0.56,
-                    0.17
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1700706": {
         "NAME": "Kel`mikhail",
@@ -3232,21 +3017,21 @@
     },
     "1700886": {
         "NAME": "Kel`claus",
-        "STRENGTH": 27,
+        "STRENGTH": 28,
         "KP": 9,
-        "SPEED": 22,
+        "SPEED": 23,
         "AGILITY": 17,
-        "CHIN": 15,
+        "CHIN": 16,
         "CONDITIONING": 8,
         "TYPE": 3,
-        "RATING": 22,
-        "STATUS": 22,
+        "RATING": 24,
+        "STATUS": 24,
         "IPS": 75,
         "HEIGHT": 2,
         "BUILD": 0,
         "WEIGHT": [
-            124,
-            121
+            125,
+            122
         ],
         "DIVISION": [
             "super-bantam",
@@ -3254,61 +3039,18 @@
             5
         ],
         "RECORD": [
-            16,
+            17,
             5,
             0
         ],
-        "RANK": 34,
+        "RANK": 26,
         "TRAINING": [
-            4,
+            3,
             1,
             false
         ],
         "FIGHTPLAN": "5H105ringR1",
-        "OPPONENT": [
-            -2,
-            1631705,
-            "003 SKuLLBReaKeR",
-            2,
-            [
-                [
-                    1,
-                    1,
-                    0.0,
-                    1.0,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    1,
-                    0.0,
-                    0.67,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    1,
-                    0.0,
-                    1.0,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    3,
-                    0.12,
-                    0.32,
-                    0.4,
-                    0.0,
-                    0.12
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1700887": {
         "NAME": "Ell`roland",
@@ -3399,7 +3141,7 @@
         "CHIN": 15,
         "CONDITIONING": 9,
         "TYPE": 3,
-        "RATING": 23,
+        "RATING": 22,
         "STATUS": 23,
         "IPS": 75,
         "HEIGHT": 2,
@@ -3415,60 +3157,17 @@
         ],
         "RECORD": [
             18,
-            4,
+            5,
             0
         ],
-        "RANK": 30,
+        "RANK": 40,
         "TRAINING": [
-            4,
             1,
+            null,
             false
         ],
         "FIGHTPLAN": "5H105insideR1",
-        "OPPONENT": [
-            8,
-            1656387,
-            "Ukashir Farooq",
-            0,
-            [
-                [
-                    6,
-                    2,
-                    0.33,
-                    0.0,
-                    0.0,
-                    0.67,
-                    0.0
-                ],
-                [
-                    6,
-                    2,
-                    0.33,
-                    0.0,
-                    0.0,
-                    0.67,
-                    0.0
-                ],
-                [
-                    6,
-                    2,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.67,
-                    0.0
-                ],
-                [
-                    6,
-                    2,
-                    0.06,
-                    0.0,
-                    0.06,
-                    0.89,
-                    0.0
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1700896": {
         "NAME": "Kel`ismayl",
@@ -4011,61 +3710,18 @@
             5
         ],
         "RECORD": [
-            15,
+            16,
             5,
             0
         ],
-        "RANK": 2,
+        "RANK": 1,
         "TRAINING": [
             1,
             4,
             false
         ],
         "FIGHTPLAN": "4H97alloutR3",
-        "OPPONENT": [
-            7,
-            1702256,
-            "2026 14",
-            6,
-            [
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.57,
-                    0.29,
-                    0.0,
-                    0.14
-                ],
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.57,
-                    0.29,
-                    0.0,
-                    0.14
-                ],
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.57,
-                    0.29,
-                    0.0,
-                    0.14
-                ],
-                [
-                    3,
-                    4,
-                    0.0,
-                    0.21,
-                    0.51,
-                    0.08,
-                    0.13
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1701201": {
         "NAME": "Kul`yayo",
@@ -4076,7 +3732,7 @@
         "CHIN": 13,
         "CONDITIONING": 6,
         "TYPE": 2,
-        "RATING": 9,
+        "RATING": 10,
         "STATUS": 10,
         "IPS": 58,
         "HEIGHT": 1,
@@ -4091,61 +3747,18 @@
             4
         ],
         "RECORD": [
-            8,
+            9,
             7,
             0
         ],
-        "RANK": 28,
+        "RANK": 24,
         "TRAINING": [
             1,
             null,
             false
         ],
         "FIGHTPLAN": "5H114alloutR1",
-        "OPPONENT": [
-            5,
-            1623575,
-            "Peter `Pete` Roberts",
-            4,
-            [
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    3,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0
-                ],
-                [
-                    2,
-                    6,
-                    0.14,
-                    0.29,
-                    0.16,
-                    0.27,
-                    0.08
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1701206": {
         "NAME": "Ell`joel",
@@ -4353,7 +3966,7 @@
         "CHIN": 14,
         "CONDITIONING": 6,
         "TYPE": 2,
-        "RATING": 1,
+        "RATING": 2,
         "STATUS": 3,
         "IPS": 74,
         "HEIGHT": 1,
@@ -4368,7 +3981,7 @@
             5
         ],
         "RECORD": [
-            5,
+            6,
             8,
             0
         ],
@@ -4379,50 +3992,7 @@
             false
         ],
         "FIGHTPLAN": "6H122alloutR2",
-        "OPPONENT": [
-            11,
-            1652052,
-            "Zoony Lazoon",
-            0,
-            [
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    6,
-                    4,
-                    0.0,
-                    0.0,
-                    0.08,
-                    0.92,
-                    0.0
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1701449": {
         "NAME": "Kel`carlos",
@@ -5011,15 +4581,15 @@
     },
     "1701709": {
         "NAME": "Fel`cam",
-        "STRENGTH": 29,
+        "STRENGTH": 30,
         "KP": 9,
         "SPEED": 20,
         "AGILITY": 14,
         "CHIN": 16,
         "CONDITIONING": 7,
         "TYPE": 0,
-        "RATING": 18,
-        "STATUS": 18,
+        "RATING": 19,
+        "STATUS": 19,
         "IPS": 25,
         "HEIGHT": -1,
         "BUILD": 3,
@@ -5033,61 +4603,18 @@
             4
         ],
         "RECORD": [
-            13,
+            14,
             2,
             0
         ],
-        "RANK": 76,
+        "RANK": 73,
         "TRAINING": [
             1,
-            null,
+            4,
             false
         ],
         "FIGHTPLAN": "6H122alloutR1",
-        "OPPONENT": [
-            11,
-            1231351,
-            "Well Would Ya Look At That",
-            4,
-            [
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    2,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.89,
-                    0.09
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1701710": {
         "NAME": "Fel`yacine",
@@ -5108,7 +4635,7 @@
             106
         ],
         "DIVISION": [
-            "junior-fly",
+            "straw",
             "eurasia",
             0
         ],
@@ -5779,7 +5306,7 @@
             113
         ],
         "DIVISION": [
-            "fly",
+            "super-fly",
             "eurasia",
             3
         ],
@@ -6200,82 +5727,39 @@
     "1702530": {
         "NAME": "Byl`amber",
         "STRENGTH": 26,
-        "KP": 8,
+        "KP": 7,
         "SPEED": 18,
-        "AGILITY": 12,
+        "AGILITY": 13,
         "CHIN": 14,
         "CONDITIONING": 6,
         "TYPE": 0,
-        "RATING": 7,
+        "RATING": 8,
         "STATUS": 10,
         "IPS": 0,
         "HEIGHT": -2,
         "BUILD": 3,
         "WEIGHT": [
-            115,
-            113
+            113,
+            111
         ],
         "DIVISION": [
             "super-fly",
             "eurasia",
-            3
+            2
         ],
         "RECORD": [
-            7,
+            8,
             4,
             1
         ],
-        "RANK": 25,
+        "RANK": 19,
         "TRAINING": [
-            3,
+            1,
             null,
-            true
+            false
         ],
         "FIGHTPLAN": "5H105alloutR1",
-        "OPPONENT": [
-            6,
-            1702245,
-            "2026 3",
-            3,
-            [
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.75,
-                    0.25,
-                    0.0,
-                    0.0
-                ],
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.75,
-                    0.25,
-                    0.0,
-                    0.0
-                ],
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.75,
-                    0.25,
-                    0.0,
-                    0.0
-                ],
-                [
-                    3,
-                    4,
-                    0.0,
-                    0.25,
-                    0.22,
-                    0.11,
-                    0.22
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1702543": {
         "NAME": "Ell`l",
@@ -6441,81 +5925,38 @@
         "NAME": "Byl`bellara",
         "STRENGTH": 20,
         "KP": 6,
-        "SPEED": 15,
-        "AGILITY": 12,
+        "SPEED": 16,
+        "AGILITY": 13,
         "CHIN": 12,
         "CONDITIONING": 6,
         "TYPE": 3,
-        "RATING": 3,
-        "STATUS": 3,
+        "RATING": 5,
+        "STATUS": 5,
         "IPS": 133,
         "HEIGHT": 1,
         "BUILD": -1,
         "WEIGHT": [
-            119,
-            117
+            117,
+            115
         ],
         "DIVISION": [
             "bantam",
             "eurasia",
-            4
+            3
         ],
         "RECORD": [
-            5,
+            6,
             6,
             0
         ],
-        "RANK": 53,
+        "RANK": 43,
         "TRAINING": [
-            3,
+            1,
             2,
             false
         ],
         "FIGHTPLAN": "5H105insideR1",
-        "OPPONENT": [
-            0,
-            1251642,
-            "The Ghost of Plastic Bags",
-            -2,
-            [
-                [
-                    1,
-                    1,
-                    0.0,
-                    1.0,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    1,
-                    0.0,
-                    1.0,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    1,
-                    0.0,
-                    1.0,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    1,
-                    2,
-                    0.16,
-                    0.37,
-                    0.32,
-                    0.0,
-                    0.16
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1702669": {
         "NAME": "Kul`jeffrey",
@@ -7080,9 +6521,9 @@
         "CHIN": 14,
         "CONDITIONING": 6,
         "TYPE": 3,
-        "RATING": 2,
+        "RATING": 1,
         "STATUS": 3,
-        "IPS": 54,
+        "IPS": 56,
         "HEIGHT": 0,
         "BUILD": 0,
         "WEIGHT": [
@@ -7096,60 +6537,17 @@
         ],
         "RECORD": [
             2,
-            5,
+            6,
             1
         ],
-        "RANK": 43,
+        "RANK": 45,
         "TRAINING": [
             1,
             null,
             false
         ],
         "FIGHTPLAN": "5H105insideR2",
-        "OPPONENT": [
-            4,
-            1704008,
-            "Toffi 032",
-            0,
-            [
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.0
-                ],
-                [
-                    3,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0
-                ],
-                [
-                    3,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0
-                ],
-                [
-                    3,
-                    2,
-                    0.0,
-                    0.0,
-                    0.17,
-                    0.0,
-                    0.78
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1703513": {
         "NAME": "Fel`alexandro",
@@ -8151,7 +7549,7 @@
         "CHIN": 13,
         "CONDITIONING": 6,
         "TYPE": 0,
-        "RATING": 0,
+        "RATING": 1,
         "STATUS": 1,
         "IPS": 50,
         "HEIGHT": -2,
@@ -8166,61 +7564,18 @@
             4
         ],
         "RECORD": [
-            1,
+            2,
             3,
             0
         ],
-        "RANK": 61,
+        "RANK": 58,
         "TRAINING": [
-            1,
+            3,
             null,
             false
         ],
         "FIGHTPLAN": "5H105alloutR3",
-        "OPPONENT": [
-            5,
-            1427436,
-            "Code Blue Tribute Fighter 41",
-            0,
-            [
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1704402": {
         "NAME": "Kul`johnny",
@@ -8231,7 +7586,7 @@
         "CHIN": 13,
         "CONDITIONING": 6,
         "TYPE": 2,
-        "RATING": 7,
+        "RATING": 6,
         "STATUS": 7,
         "IPS": 0,
         "HEIGHT": 0,
@@ -8247,60 +7602,17 @@
         ],
         "RECORD": [
             4,
-            0,
+            1,
             0
         ],
-        "RANK": 34,
+        "RANK": 27,
         "TRAINING": [
             1,
-            3,
+            null,
             false
         ],
         "FIGHTPLAN": "6H122alloutR1",
-        "OPPONENT": [
-            11,
-            1700114,
-            "SuperFly Liam Mikalauskas",
-            1,
-            [
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ],
-                [
-                    6,
-                    1,
-                    0.0,
-                    0.0,
-                    0.0,
-                    1.0,
-                    0.0
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1704415": {
         "NAME": "Ell`james",
@@ -8481,7 +7793,7 @@
             106
         ],
         "DIVISION": [
-            "junior-fly",
+            "straw",
             "eurasia",
             0
         ],
@@ -8547,7 +7859,7 @@
         "TYPE": 2,
         "RATING": 0,
         "STATUS": 0,
-        "IPS": 54,
+        "IPS": 59,
         "HEIGHT": 1,
         "BUILD": -2,
         "WEIGHT": [
@@ -8561,60 +7873,17 @@
         ],
         "RECORD": [
             0,
-            3,
+            4,
             0
         ],
-        "RANK": 48,
+        "RANK": 46,
         "TRAINING": [
             1,
             null,
             false
         ],
         "FIGHTPLAN": "5H114insideR1",
-        "OPPONENT": [
-            2,
-            1705293,
-            "Effing Polite and Darned Civil",
-            0,
-            [
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1704560": {
         "NAME": "Ell`anja",
@@ -9601,60 +8870,17 @@
         ],
         "RECORD": [
             0,
-            0,
+            1,
             0
         ],
-        "RANK": 0,
+        "RANK": 42,
         "TRAINING": [
             3,
             null,
             false
         ],
         "FIGHTPLAN": "417clinchR1",
-        "OPPONENT": [
-            13,
-            1705085,
-            "StormVortex",
-            0,
-            [
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                [
-                    -1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ]
-            ]
-        ]
+        "OPPONENT": null
     },
     "1705381": {
         "NAME": "Kul`holly",
@@ -10055,5 +9281,42 @@
                 ]
             ]
         ]
+    },
+    "1705589": {
+        "NAME": "Kul`mick",
+        "STRENGTH": 13,
+        "KP": 4,
+        "SPEED": 8,
+        "AGILITY": 6,
+        "CHIN": 13,
+        "CONDITIONING": 6,
+        "TYPE": 0,
+        "RATING": 0,
+        "STATUS": 0,
+        "IPS": 0,
+        "HEIGHT": 19,
+        "BUILD": -2,
+        "WEIGHT": [
+            282,
+            276
+        ],
+        "DIVISION": [
+            "heavy",
+            "eurasia",
+            16
+        ],
+        "RECORD": [
+            0,
+            0,
+            0
+        ],
+        "RANK": 0,
+        "TRAINING": [
+            2,
+            null,
+            false
+        ],
+        "FIGHTPLAN": null,
+        "OPPONENT": null
     }
 }
